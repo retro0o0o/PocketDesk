@@ -1,0 +1,12 @@
+# Build output
+pc/bin/
+pc/obj/
+android/build/
+PocketDesk-PC/
+*.apk
+*.idsig
+
+# App-signing key: never publish this
+android/keystore/
+*.jks
+*.keystore
